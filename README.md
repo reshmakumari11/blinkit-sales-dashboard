@@ -1,2 +1,2 @@
 # blinkit-sales-dashboard
-Power BI dashboard analysing Blinkit grocery sales.
+Blinkit Sales Analysis Dashboard using Power BI, Excel, and DAX | Interactive data visualization, sales trends, outlet performance, and business insights.
